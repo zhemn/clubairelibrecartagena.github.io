@@ -152,6 +152,21 @@
       border-radius: 3px;
       font-size: 14px;
     }
+    /* Aviso temporal por incidencia bancaria. Retirar al restablecerse el servicio. */
+    .cal-bank-alert {
+      margin: 0 0 22px;
+      padding: 16px 18px;
+      background: #fff1e0;
+      color: #71381c;
+      border: 1px solid #d5a362;
+      border-left: 5px solid #b5573c;
+      border-radius: 4px;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .cal-bank-alert h3 { margin: 0 0 8px; font-size: 17px; }
+    .cal-bank-alert p { margin: 0 0 8px; }
+    .cal-bank-alert p:last-child { margin-bottom: 0; }
     .cal-msg.ok { background: #e3f0e6; color: #2c5235; border: 1px solid #a6c9ad; }
     .cal-msg.err { background: #f5e3e1; color: #7a2c1e; border: 1px solid #d9a89e; }
   </style>
@@ -162,6 +177,13 @@
   </div>
 
   <div class="cal-body" id="cal-body-form">
+    <!-- Aviso temporal por incidencia bancaria -->
+    <aside class="cal-bank-alert" role="alert" aria-labelledby="cal-bank-alert-title">
+      <h3 id="cal-bank-alert-title">⚠️ AVISO IMPORTANTE · Incidencia bancaria</h3>
+      <p>Estamos teniendo una incidencia con la cuenta bancaria del club. Los ingresos y transferencias afectados serán rechazados y habrá que repetirlos más adelante.</p>
+      <p><strong>No realices nuevos ingresos hasta nuevo aviso.</strong> Si ya has realizado una transferencia, espera a que se confirme su devolución y a que el club comunique la resolución de la incidencia antes de repetirla.</p>
+      <p>Disculpad las molestias.</p>
+    </aside>
     <form id="cal-form">
 
       <div class="cal-step">
@@ -434,7 +456,8 @@
       <div class="cal-step">
         <span class="cal-step-label">6 · Pago por transferencia</span>
         <div class="cal-bizum-box">
-          Haz una transferencia a la cuenta del Club Aire Libre Cartagena:<br>
+          <strong>Pago temporalmente aplazado por incidencia bancaria. No realices la transferencia hasta nuevo aviso del club.</strong><br><br>
+          Cuando se resuelva la incidencia, haz una transferencia a la cuenta del Club Aire Libre Cartagena:<br>
           <strong>ES35 0073 0100 5905 0551 7024</strong><br>
           Por el importe exacto mostrado arriba.<br>
           En el concepto escribe tu <strong>NIF y nombre</strong>.<br>
